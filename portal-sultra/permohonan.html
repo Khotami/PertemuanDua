@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Permohonan Informasi PPID - Pemerintah Provinsi Sulawesi Tenggara</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container">
+      <span>SITUS RESMI PEMERINTAH PROVINSI SULAWESI TENGGARA</span>
+      <div class="topbar-links">
+        <a href="#">Bantuan & aksesibilitas</a>
+        <a href="#">Webmail ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <img src="assets/sultra.svg" alt="Logo Sultra">
+        <div class="brand-text">
+          <span>PEMERINTAH PROVINSI</span>
+          <strong>Sulawesi Tenggara</strong>
+        </div>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="#">Profil</a></li>
+        <li><a href="index.html">Layanan</a></li>
+        <li><a href="#">Berita</a></li>
+        <li><a href="informasi-publik.html" class="active">Informasi publik</a></li>
+        <li><a href="#">Galeri</a></li>
+        <li><a href="#">Cari</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb">Beranda / Informasi publik / <span>Permohonan PPID</span></div>
+      <h1>Layanan Permohonan Informasi</h1>
+      <p>Ajukan permohonan dokumen publik atau pantau dan kelola pengajuan Anda.</p>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="crud-layout">
+        
+        <!-- Kolom Kiri: Form Create & Update -->
+        <div class="form-card">
+          <h2 id="form-title">Ajukan Permohonan Baru</h2>
+          <form id="form-permohonan">
+            <input type="hidden" id="permohonan-id">
+            
+            <div class="form-group">
+              <label for="nama">Nama Lengkap Pemohon</label>
+              <input type="text" id="nama" required placeholder="Contoh: Budi Santoso">
+            </div>
+
+            <div class="form-group">
+              <label for="email">Alamat Email</label>
+              <input type="email" id="email" required placeholder="budi@email.com">
+            </div>
+
+            <div class="form-group">
+              <label for="kategori">Kategori Informasi</label>
+              <select id="kategori" required>
+                <option value="Informasi Berkala">Informasi Berkala</option>
+                <option value="Informasi Setiap Saat">Informasi Setiap Saat</option>
+                <option value="Informasi Serta Merta">Informasi Serta Merta</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="rincian">Rincian Informasi yang Dibutuhkan</label>
+              <textarea id="rincian" rows="4" required placeholder="Tuliskan detail dokumen atau data yang diminta..."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary" id="btn-submit">Kirim Permohonan</button>
+              <button type="button" class="btn-outline" id="btn-batal" style="display: none;">Batal Edit</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Kolom Kanan: Daftar Permohonan (Read, Edit, Delete) -->
+        <div class="list-card">
+          <h2>Daftar Permohonan Masuk</h2>
+          <div id="daftar-permohonan">
+            <p style="font-size: 13px; color: #64748b;">Memuat data permohonan...</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-info">
+          <h4>Pemerintah Provinsi Sulawesi Tenggara</h4>
+          <p>Kompleks Bumi Praja Anduonohu, Poasia<br>Kota Kendari, Sulawesi Tenggara 93231</p>
+          <p>Senin–Jumat · 08.00–15.45 WITA</p>
+        </div>
+        <div class="footer-links">
+          <a href="#">Dokumen</a>
+          <a href="#">IPKD</a>
+          <a href="#">Kontak</a>
+          <a href="#">Pengaduan</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Pemerintah Provinsi Sulawesi Tenggara</span>
+        <div>
+          <a href="#">Kebijakan privasi</a>
+          <a href="#">Peta situs & panduan</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
